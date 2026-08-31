@@ -1,0 +1,1 @@
+{"name":"branch-aseca-dangachua","private":true,"workspaces":["apps/*","packages/*"],"scripts":{"dev":"concurrently \"npm -w @aseca/web run dev\" \"npm -w @aseca/api run dev\"","build":"npm run build --workspaces","typecheck":"npm run typecheck --workspaces"},"devDependencies":{"concurrently":"^9.2.1","typescript":"^5.8.3"}}
